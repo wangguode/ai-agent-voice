@@ -9,15 +9,17 @@
 # 🎙️ AI Agent 与实时语音工程全景实战手册
 ### (Coding Agent Harness · AI Agent Architecture · Agentic RAG · Voice Agent Full-Stack Guide)
 
-[![Author](https://img.shields.io/badge/作者-王果ai-0084FF?style=flat-square&logo=zhihu)](https://www.zhihu.com/people/wang-guo-ha-53)
+[![Zhihu](https://img.shields.io/badge/Zhihu-Wang_Guo-0084FF?style=flat-square&logo=zhihu)](https://www.zhihu.com/people/wang-guo-ha-53)
 [![Articles](https://img.shields.io/badge/体系化长文-100+_篇-brightgreen?style=flat-square)](https://www.zhihu.com/people/wang-guo-ha-53/posts)
-[![Stars](https://img.shields.io/github/stars/wangguode/ai-agent-voice?style=flat-square)](https://github.com/wangguode/ai-agent-voice/stargazers)
 
-> **从架构原理到生产级落地**：本仓库是 **王果（知乎 [@王果ai](https://www.zhihu.com/people/wang-guo-ha-53)，1.2 万关注）** 的开源知识库与可运行代码实验室，涵盖 **Voice Agent 实时语音机器人全栈架构**、**Codex / Claude Code 式编码智能体与 Harness/Loop Engineering**、**AI Agent 七层工程架构（29 讲）**、**企业级 RAG 七层模型（10 讲）** 以及 **百万架构师高并发实战（24 讲）**。
+> **从架构原理到生产级落地**：本仓库是 **Wang Guo（知乎 [@王果ai](https://www.zhihu.com/people/wang-guo-ha-53)）** 的开源知识库与可运行代码实验室，涵盖 **Voice Agent 实时语音机器人全栈架构**、**Codex / Claude Code 式编码智能体与 Harness/Loop Engineering**、**AI Agent 七层工程架构（29 讲）**、**企业级 RAG 七层模型（10 讲）** 以及 **百万架构师高并发实战（24 讲）**。
 
 </div>
 
 ---
+
+
+> **Note on latency figures:** Latency numbers such as `<60ms` or `0.16ms` referenced below reflect pre-recorded demo setup/configuration values rather than live production end-to-end benchmarks.
 
 ## 🧭 核心架构视图与旗舰实战项目 (Architecture & Flagship Repos)
 
@@ -31,9 +33,9 @@
 
 | 旗舰独立仓库 / 在线产品 | 技术栈 | 开箱即用核心能力 |
 | :--- | :--- | :--- |
-| 🎙️ [**hardcall**](https://github.com/wangguode/hardcall) · [🌐 在线体验](https://hardcall.statementflow.win) | **Swift 6 (macOS/iOS)** + **Next.js 16** + **Web Speech / Audio** | **52ms 毫秒级实时打断** AI 高压语音面试与演说路演模拟器：支持真实语音对话、4 大结构化题库（大厂行为面试/系统设计/薪资谈判/路演演讲）与高管级表达重构报告 |
-| 🧩 [**zhishu-agent**](https://github.com/wangguode/zhishu-agent) | **Java 17 (Spring Boot 3)** + **Next.js/React** + **Python 零依赖 CLI** | **知枢智能体 (Zhishu Agent)**：通用 AI Agent 与编码智能体可视化工作台 (`Harness Agent`) + ReAct 工具链/MCP/Skills 动态配置 + 单测自修复闭环 + HITL 审批拦截 + `/compact` 压缩 |
-| 📞 **voice-agent-rtp-gateway** *(商业核心·私有)* | **Java 17 (Spring Boot 3)** + **Next.js/React** + **Python (Pipecat 1.15)** | FreeSWITCH 8kHz RTP/WebSocket 边缘网关 + 实时语音工作台 (`Voice Agent · RTP Gateway`) + 60ms 毫秒级 `clearAudio` 打断 + 语音工具调用与大模型问答 |
+| 🎙️ **hardcall**（私有仓库）· [🌐 在线体验](https://hardcall.statementflow.win) | **Swift 6 (macOS/iOS)** + **Next.js 16** + **Web Speech / Audio** | **52ms 毫秒级实时打断** AI 高压语音面试与演说路演模拟器：支持真实语音对话、4 大结构化题库（大厂行为面试/系统设计/薪资谈判/路演演讲）与高管级表达重构报告 |
+| 🧩 **zhishu-agent**（私有仓库）· [🌐 在线预览](https://traceleaf-lab.pages.dev/chat/zhishu/) | **Java 17 (Spring Boot 3)** + **Next.js/React** + **Python 零依赖 CLI** | **知枢智能体 (Zhishu Agent)**：通用 AI Agent 与编码智能体可视化工作台 (`Harness Agent`) + ReAct 工具链/MCP/Skills 动态配置 + 单测自修复闭环 + HITL 审批拦截 + `/compact` 压缩 |
+| 📞 **voice-agent-rtp-gateway** *(私有仓库)* | **Java 17 (Spring Boot 3)** + **Next.js/React** + **Python (Pipecat 1.15)** | FreeSWITCH 8kHz RTP/WebSocket 边缘网关 + 实时语音工作台 (`Voice Agent · RTP Gateway`) + 60ms 毫秒级 `clearAudio` 打断 + 语音工具调用与大模型问答 |
 | 📊 [**statementflow-ai**](https://github.com/wangguode/statementflow-ai) · [🌐 在线使用](https://statementflow.win) | **Next.js 16** + **Cloudflare Workers** + **pdf.js + Vision OCR** | **确定性财务平账引擎**：支持 105+ 全球银行 PDF 批量本地解析、扫描件视觉 OCR、`$0.00` 复式平账与 QuickBooks/Xero 一键导出 |
 
 ---
